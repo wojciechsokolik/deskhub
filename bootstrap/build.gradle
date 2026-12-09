@@ -1,0 +1,39 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot'
+    id 'io.spring.dependency-management'
+}
+
+dependencies {
+    implementation project(':shared-kernel')
+
+    implementation project(':space-api')
+    implementation project(':space-impl')
+
+    implementation project(':membership-api')
+    implementation project(':membership-impl')
+
+    implementation project(':booking-api')
+    implementation project(':booking-impl')
+
+    implementation project(':billing-api')
+    implementation project(':billing-impl')
+
+    implementation project(':notification-api')
+    implementation project(':notification-impl')
+
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+    implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+    implementation 'org.springframework.boot:spring-boot-starter-liquibase'
+
+    runtimeOnly 'org.postgresql:postgresql'
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-data-jpa-test'
+    testImplementation 'org.springframework.boot:spring-boot-starter-validation-test'
+    testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+    testImplementation 'org.testcontainers:testcontainers-postgresql'
+    testImplementation 'com.tngtech.archunit:archunit-junit5:1.4.2'
+
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}

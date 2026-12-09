@@ -1,1 +1,24 @@
 rootProject.name = 'deskhub'
+
+include 'shared-kernel'
+include 'bootstrap'
+
+include 'space-api', 'space-impl'
+project(':space-api').projectDir = file('space/space-api')
+project(':space-impl').projectDir = file('space/space-impl')
+
+include 'membership-api', 'membership-impl'
+project(':membership-api').projectDir = file('membership/membership-api')
+project(':membership-impl').projectDir = file('membership/membership-impl')
+
+include 'booking-api', 'booking-impl'
+project(':booking-api').projectDir = file('booking/booking-api')
+project(':booking-impl').projectDir = file('booking/booking-impl')
+
+include 'billing-api', 'billing-impl'
+project(':billing-api').projectDir = file('billing/billing-api')
+project(':billing-impl').projectDir = file('billing/billing-impl')
+
+include 'notification-api', 'notification-impl'
+project(':notification-api').projectDir = file('notification/notification-api')
+project(':notification-impl').projectDir = file('notification/notification-impl')

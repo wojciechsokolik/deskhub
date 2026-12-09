@@ -1,0 +1,8 @@
+plugins {
+    id 'java-library'
+}
+
+dependencies {
+    implementation project(':notification-api')
+    implementation project(':shared-kernel')
+}
